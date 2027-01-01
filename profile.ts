@@ -105,7 +105,7 @@ export const projects: Project[] = [
     category: "Reinforcement Learning",
     tags: ["ESS"],
     image: "/ess.png",
-    repository: "https://github.com/kimjhn/sejong-rl-team9-ess-ppo",
+    repository: "https://github.com/hanyoung454/ESS-operations-and-maintenance.git",
   },
   {
     slug: "portfolio",

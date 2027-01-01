@@ -265,7 +265,11 @@ export default function Portfolio({
               <ArrowUpRight />
             </a>
           )}
-          <a href={url(x) + "#readme"} target="_blank" rel="noreferrer">
+          <a
+            href={x.slug === "ess" ? url(x) : url(x) + "#readme"}
+            target="_blank"
+            rel="noreferrer"
+          >
             <Github />
             GitHub README
             <ArrowUpRight />
