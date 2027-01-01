@@ -124,4 +124,31 @@ export const studies: Record<string, Study> = {
       ["검증 정확도", "Validation", 91.83],
     ],
   },
+  portfolio: {
+    intro: [
+      "인공지능 프로젝트의 실험 과정과 결과를 한눈에 볼 수 있도록 만든 개인 웹사이트입니다. 관심 있는 프로젝트를 열어 그래프와 기술을 살펴보고 GitHub에서 원본 코드를 확인할 수 있습니다.",
+      "I built this site to share the process and results behind my AI projects. Each project pairs a short report with a link to its source code.",
+    ],
+    tools: ["Next.js", "React", "TypeScript", "CSS", "GitHub API", "Vercel"],
+    steps: [
+      [
+        "프로젝트 기본 정보와 상세 보고서를 분리하고, 카드와 팝업에서 같은 프로젝트 식별자를 사용해 연결했습니다.",
+        "I separated card data from full reports and linked them through a shared project slug.",
+      ],
+      [
+        "화면 너비에 따라 카드가 3열에서 1열까지 바뀌도록 구성하고, 한국어와 영어, 밝은 테마와 어두운 테마를 선택할 수 있게 했습니다.",
+        "I built a responsive grid with one to three columns and added Korean, English, light and dark modes.",
+      ],
+      [
+        "GitHub 응답을 기다리는 동안 저장된 공개 데이터를 먼저 표시하고, 최신 활동을 받아오면 화면을 갱신하도록 구현했습니다.",
+        "I render a saved GitHub snapshot first and refresh the activity section when the API responds.",
+      ],
+    ],
+    result: [
+      "다섯 프로젝트의 소개, 사용 기술, 진행 과정과 결과를 한 페이지에서 확인할 수 있습니다. 보고서를 닫으면 보던 카드로 돌아가고, 각 프로젝트의 README와 배포 사이트로 바로 이동할 수 있습니다.",
+      "Visitors can browse five reports without leaving the page, return to the selected card and follow links to GitHub or the live portfolio.",
+    ],
+    caption: ["포트폴리오 첫 화면과 프로필 영역", "Portfolio home and profile"],
+    image: "/portfolio-cover.png",
+  },
 };

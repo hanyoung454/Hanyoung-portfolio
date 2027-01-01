@@ -834,3 +834,11 @@ dialog::backdrop {
   font-size: inherit;
   font-weight: 750;
 }
+
+[data-project="portfolio"] .cover img {
+  object-position: center top;
+}
+.report .demoLink {
+  margin-bottom: 12px;
+  color: var(--accent);
+}

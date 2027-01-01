@@ -56,22 +56,6 @@ export type Project = {
 };
 export const projects: Project[] = [
   {
-    slug: "ess",
-    name: "ESS-operations-and-maintenance",
-    title: [
-      "강화학습 기반 ESS 제어",
-      "ESS Control with Reinforcement Learning",
-    ],
-    description: [
-      "강화학습을 활용해 세 공장의 에너지 저장 시스템(ESS)을 제어하는 프로젝트입니다.",
-      "Controlling energy storage across three plants using reinforcement learning.",
-    ],
-    category: "Reinforcement Learning",
-    tags: ["ESS"],
-    image: "/ess.png",
-    repository: "https://github.com/kimjhn/sejong-rl-team9-ess-ppo",
-  },
-  {
     slug: "bike",
     name: "Time-Series-Analysis-of-Seoul-Public-Bike-Ttareungi-Demand",
     title: ["서울시 따릉이 수요 분석", "Seoul Bike Demand Analysis"],
@@ -106,5 +90,35 @@ export const projects: Project[] = [
     category: "Computer Vision",
     tags: ["Deep Learning", "Full Stack"],
     image: "/tucson.png",
+  },
+  {
+    slug: "ess",
+    name: "ESS-operations-and-maintenance",
+    title: [
+      "강화학습 기반 ESS 제어",
+      "ESS Control with Reinforcement Learning",
+    ],
+    description: [
+      "강화학습을 활용해 세 공장의 에너지 저장 시스템(ESS)을 제어하는 프로젝트입니다.",
+      "Controlling energy storage across three plants using reinforcement learning.",
+    ],
+    category: "Reinforcement Learning",
+    tags: ["ESS"],
+    image: "/ess.png",
+    repository: "https://github.com/kimjhn/sejong-rl-team9-ess-ppo",
+  },
+  {
+    slug: "portfolio",
+    name: "Hanyoung-portfolio",
+    title: ["개인 포트폴리오 웹사이트", "Personal Portfolio Website"],
+    description: [
+      "Next.js로 프로젝트와 GitHub 활동을 한곳에 정리하고 Vercel에 배포한 개인 포트폴리오입니다.",
+      "A Next.js portfolio for project reports and GitHub activity, deployed on Vercel.",
+    ],
+    category: "Web Development",
+    tags: ["Next.js", "React", "TypeScript", "CSS", "GitHub API", "Vercel"],
+    repository: "https://github.com/hanyoung454/Hanyoung-portfolio",
+    demo: "https://hanyoung-portfolio.vercel.app/",
+    image: "/portfolio-cover.png",
   },
 ];

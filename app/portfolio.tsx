@@ -254,6 +254,17 @@ export default function Portfolio({
               </figure>
             </>
           )}
+          {x.demo && (
+            <a
+              className="demoLink"
+              href={x.demo}
+              target="_blank"
+              rel="noreferrer"
+            >
+              {tr("사이트 열기", "Visit site")}
+              <ArrowUpRight />
+            </a>
+          )}
           <a href={url(x) + "#readme"} target="_blank" rel="noreferrer">
             <Github />
             GitHub README
@@ -474,11 +485,7 @@ export default function Portfolio({
               </div>
             )}
             {cards(
-              detail
-                ? [detail]
-                : home
-                  ? [...projects.slice(1), projects[0]]
-                  : filtered.slice(0, limit),
+              detail ? [detail] : home ? projects : filtered.slice(0, limit),
             )}
             {!home && !detail && !filtered.length && (
               <p>{tr("검색 결과가 없습니다.", "No results.")}</p>
